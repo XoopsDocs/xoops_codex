@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Codex
+  structure:
+    - type: space
+      key: space-xoops-codex
+      title: XOOPS Codex
+      path: xoops-codex
+      default: true
+      content:
+        directory: ./
